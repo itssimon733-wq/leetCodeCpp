@@ -12,7 +12,7 @@ int main() {
         std::cout << "Your target: " << target << " not found." << std::endl;
     }
     else {
-        std::cout << "Your target: " << target << " found at the index: " << binary_search(nums, target) << std::endl;
+        std::cout << "Your target: " << target << " found at the index: " << binary_search(nums, target) << std::endl;// doesn't work for elements at index 0
     }
     return 0;
 }
