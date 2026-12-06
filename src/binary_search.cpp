@@ -4,7 +4,7 @@
 int binary_search(const std::vector<int>& nums, int target);
 
 int main() {
-    std::vector<int> nums = {4,8,15,16,23,42};
+    std::vector<int> nums = {3,8,15,16,23,31,42,53};
     if(nums.empty()) {
         std::cout << "Nothing to search here ⚠️ !" << std::endl;
         return 0;
