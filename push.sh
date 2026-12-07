@@ -1,6 +1,8 @@
 #!/bin/bash
 
-COMMIT_MSG="${1:-Updated C++ leetCode problem}"
+default_msg="Updated leetcode problem."
+read -p "Enter your commit message [$default_msg]: " commit_msg
+commit_msg="${commit_msg:-default_msg}"
 
 echo "==========================================="
 echo "🚀 Building and pushing leetCode problem..."
@@ -14,7 +16,7 @@ git add -A
 
 echo "📝 Creating commit..."
 
-if ! git commit -m "$COMMIT_MSG"; then
+if ! git commit -m "$commit_msg"; then
     echo "⚠️ Commit failed or nothing to commit."
     exit 1
 fi
