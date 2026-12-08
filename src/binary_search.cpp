@@ -26,7 +26,7 @@ int binary_search(const std::vector<int>& nums, int target) {
     if(nums.empty()) {
         return -1;
     }
-    size_t n = nums.size();
+    int n = static_cast<int>(nums.size());
     int low{0};
     int high = n - 1;
 

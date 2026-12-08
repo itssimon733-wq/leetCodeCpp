@@ -11,8 +11,8 @@ public:
                                                                                     respectively since it is a recursion.
                                                                                     */
 
-        size_t m = nums1.size();        //size of nums1 --3
-        size_t n = nums2.size();        //size of nums2 --4
+        int m = static_cast<int>(nums1.size());        //size of nums1 --3
+        int n = static_cast<int>(nums2.size());        //size of nums2 --4
 
         int lo{0};                      /*lowest possible partition :
                                                 pass1 lo = 0
