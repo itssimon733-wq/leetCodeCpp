@@ -19,6 +19,7 @@ int main() {
     else {
         std::cout << "Your target: " << target << " found at the index: " << result <<" 🎉." <<std::endl;
     }
+    
     return 0;
 }
 

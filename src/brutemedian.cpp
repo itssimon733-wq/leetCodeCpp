@@ -54,7 +54,7 @@ std::vector<int> randomSorted(std::mt19937& rng, int size) {
 }
 
 int main() {
-    std::mt19937 rng(42);
+    std::mt19937 rng(42);//random number
     std::uniform_int_distribution<int> len(0, 6);
     Solution s;
 
